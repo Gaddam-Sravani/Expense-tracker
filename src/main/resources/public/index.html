@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Personal Expense Tracker</h1>
+
+  <div class="card">
+    <h3>Category Summary</h3>
+    <div id="summary" class="summary-grid">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h3>Add New Expense</h3>
+    <form id="expenseForm">
+      <div>
+        <label for="categoryId">Category</label>
+        <select id="categoryId" required>
+          <option value="1">1 - Food</option>
+          <option value="2">2 - Travel</option>
+          <option value="3">3 - Books</option>
+          <option value="4">4 - Misc</option>
+        </select>
+      </div>
+      <div>
+        <label for="amount">Amount (₹)</label>
+        <input type="number" step="0.01" id="amount" placeholder="150.00" required />
+      </div>
+      <div>
+        <label for="expenseDate">Date</label>
+        <input type="date" id="expenseDate" required />
+      </div>
+      <div>
+        <label for="note">Note</label>
+        <input type="text" id="note" placeholder="Lunch, bus ticket..." required />
+      </div>
+      <div>
+        <button type="submit">Add Expense</button>
+      </div>
+    </form>
+    <p id="statusMsg" class="status-msg"></p>
+  </div>
+
+  <div class="card">
+    <h3>All Expenses</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Date</th>
+          <th>Category</th>
+          <th>Amount</th>
+          <th>Note</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="expenseTableBody"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

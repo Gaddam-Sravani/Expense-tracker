@@ -14,7 +14,9 @@ public class Expense {
 		this.expenseDate=expenseDate;
 		this.note=note;
 	}
+	public Expense() {
 	
+	}
 	public Expense(int expenseId, int categoryId, String categoryName, BigDecimal amount, LocalDate expenseDate, String note) {
 		this.categoryId=categoryId;
 		this.categoryName=categoryName;
